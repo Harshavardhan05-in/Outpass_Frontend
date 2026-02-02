@@ -56,10 +56,12 @@ export const Home = () => {
       </div>
     </div>
         )
-    }else{
+    }else if(!offData.isAdmin){
       return (
         <CheckIn />
       )
+    }else{
+      return <h1> Loading.....</h1>
     }
 };
 
